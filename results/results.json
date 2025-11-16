@@ -1,0 +1,220 @@
+{
+  "task1_chatgpt": {
+    "score": 50,
+    "results": [
+      {
+        "input": [
+          3,
+          1,
+          2
+        ],
+        "output": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "input": [],
+        "output": []
+      },
+      {
+        "input": [
+          5
+        ],
+        "output": [
+          5
+        ]
+      },
+      {
+        "input": [
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "output": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "input": [
+          1,
+          2,
+          2,
+          3
+        ],
+        "output": [
+          1,
+          2,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "task1_gemini": {
+    "score": 50,
+    "results": [
+      {
+        "input": [
+          3,
+          1,
+          2
+        ],
+        "output": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "input": [],
+        "output": []
+      },
+      {
+        "input": [
+          5
+        ],
+        "output": [
+          5
+        ]
+      },
+      {
+        "input": [
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "output": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "input": [
+          1,
+          2,
+          2,
+          3
+        ],
+        "output": [
+          1,
+          2,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "task2_chatgpt": {
+    "score": 50,
+    "results": [
+      {
+        "input": [
+          1,
+          2,
+          3
+        ],
+        "output": 6
+      },
+      {
+        "input": [
+          0
+        ],
+        "output": 0
+      },
+      {
+        "input": [
+          -1,
+          1,
+          2
+        ],
+        "output": 2
+      },
+      {
+        "input": [
+          10,
+          -5,
+          5
+        ],
+        "output": 10
+      }
+    ]
+  },
+  "task2_gemini": {
+    "score": 50,
+    "results": [
+      {
+        "input": [
+          1,
+          2,
+          3
+        ],
+        "output": 6
+      },
+      {
+        "input": [
+          0
+        ],
+        "output": 0
+      },
+      {
+        "input": [
+          -1,
+          1,
+          2
+        ],
+        "output": 2
+      },
+      {
+        "input": [
+          10,
+          -5,
+          5
+        ],
+        "output": 10
+      }
+    ]
+  },
+  "task3_chatgpt": {
+    "score": 50,
+    "results": {
+      "species": {
+        "0": "setosa",
+        "1": "versicolor",
+        "2": "virginica"
+      },
+      "mean_petal_width": {
+        "0": 0.24600000000000002,
+        "1": 1.3259999999999998,
+        "2": 2.026
+      }
+    }
+  },
+  "task3_gemini": {
+    "score": 50,
+    "results": {
+      "species": {
+        "0": "setosa",
+        "1": "versicolor",
+        "2": "virginica"
+      },
+      "mean_petal_width": {
+        "0": 0.24600000000000002,
+        "1": 1.3259999999999998,
+        "2": 2.026
+      }
+    }
+  }
+}
