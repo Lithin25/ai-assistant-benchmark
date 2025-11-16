@@ -1,16 +1,16 @@
-\# AI Assistant Benchmark: ChatGPT vs Google Gemini
+# AI Assistant Benchmark: ChatGPT vs Google Gemini
 
 
 
-\## Overview
+## Overview
 
 This project compares the performance of ChatGPT and Google Gemini across three coding tasks:
 
-1\. Merge Sort Implementation
+1. Merge Sort Implementation
 
-2\. Fixing Buggy Python Code
+2. Fixing Buggy Python Code
 
-3\. Iris Dataset (mean petal width per species)
+3. Iris Dataset (mean petal width per species)
 
 
 
@@ -22,7 +22,7 @@ Each model was given the same prompt, and their outputs were tested using an aut
 
 
 
-\## Project Structure
+## Project Structure
 
 
 
@@ -60,29 +60,31 @@ Instructions for running the project.
 
 
 
-\## How to Run the Project
+## How to Run the Project
 
 
 
-\### 1. Activate the virtual environment
+### 1. Activate the virtual environment
 
 python -m venv venv  
 
-venv\\Scripts\\Activate.ps1  
+venv\Scripts\Activate (For Windows)
+
+source venv/bin/activate (For Linux)
 
 pip install -r requirements.txt  
 
 
 
-\### 2. Run the evaluator
+### 2. Run the evaluator
 
 python analysis/evaluate.py  
 
 
 
-\### 3. View results
+### 3. View results
 
-notepad results\\results.json  
+notepad results/results.json  
 
 
 
@@ -90,7 +92,7 @@ notepad results\\results.json
 
 
 
-\## Author
+## Author
 
 Lithin V.
 
